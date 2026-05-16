@@ -1,0 +1,58 @@
+body{
+    margin:3% 0% 0% 0%;
+    padding:0;
+    font-family:Arial;
+}
+
+.chitiet{
+    width:100%;
+    margin:auto;
+    text-align:center;
+    padding-top:10px;
+}
+
+.dangky{
+    background:orangered;
+    color:white;
+    text-decoration:none;
+    padding:10px 25px;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    display:inline-block;
+    margin-bottom:10px;
+}
+
+.tieude img{
+    width:700px;
+    margin-bottom:5px;
+}
+
+.mota-title h2,.lich-title h2{
+    width:150px;
+    margin:auto;
+    margin-top:20px;
+    margin-bottom:5px;
+    background:orangered;
+    color:white;
+    padding:8px;
+    border-radius:30px;
+    font-size:22px;
+}
+
+.mota{
+    width:60%;
+    margin:auto;
+}
+
+.mota p{
+    font-size:16px;
+    line-height:28px;
+    color:rgba(242, 73, 3, 1);
+}
+
+.lichhoc img{
+    width:700px;
+    margin-top:5px;
+    margin-bottom:20px;
+}

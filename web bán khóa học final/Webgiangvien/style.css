@@ -1,0 +1,138 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+   
+    padding:20px;
+}
+
+.gallery{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr 1fr;
+
+    gap:12px;
+}
+
+.card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    text-decoration:none;
+
+    background:#ddd;
+}
+
+.card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:0.4s;
+}
+.card:hover img{
+
+    transform:scale(1.05);
+}
+
+.big{
+
+    grid-row:span 2;
+
+    height:720px;
+}
+
+.tall{
+
+    grid-row:span 2;
+
+    height:480px;
+}
+
+.card:not(.big):not(.tall){
+
+    height:350px;
+}
+
+.overlay{
+
+    position:absolute;
+
+    left:0;
+    bottom:0;
+
+    width:100%;
+
+    padding:20px;
+
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,0.85),
+        transparent
+    );
+
+    color:white;
+
+    opacity:0;
+
+    transition:0.3s;
+}
+
+.card:hover .overlay{
+
+    opacity:1;
+}
+
+.overlay h2{
+
+    font-size:28px;
+
+    margin-bottom:10px;
+}
+
+.overlay p{
+
+    font-size:15px;
+
+    line-height:1.5;
+}
+
+@media(max-width:900px){
+
+    .gallery{
+
+        grid-template-columns:1fr;
+    }
+
+    .big,
+    .tall,
+    .card{
+
+        height:300px !important;
+    }
+
+    .overlay h2{
+
+        font-size:22px;
+    }
+
+    .overlay p{
+
+        font-size:14px;
+    }
+}

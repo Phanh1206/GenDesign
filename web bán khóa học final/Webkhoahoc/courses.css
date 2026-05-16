@@ -1,0 +1,115 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial;
+}
+
+.khoahoc{
+    width:90%;
+    margin:auto;
+}
+
+.khoahoc h1{
+    text-align:center;
+    color:rgba(242,73,3,1);
+    margin:40px 0px;
+}
+
+.danhsach{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+
+.box{
+    width:23%;
+    margin-bottom:30px;
+    padding:15px;
+    box-sizing:border-box;
+    border-radius:10px;
+}
+.nen{
+    height:180px;
+    border-radius:6px;
+    position:relative;
+    overflow:visible;
+}
+
+.photoshop{
+    background:linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+.illustrator{
+    background:linear-gradient(to right, #ff512f, #f09819);
+}
+
+.premiere{
+    background:linear-gradient(to right, #8e2de2, #4a00e0);
+}
+
+.after{
+    background:linear-gradient(to right, #ff00cc, #333399);
+}
+
+.uiux{
+    background:linear-gradient(to right, #f7971e, #ffd200);
+}
+
+.powerpoint{
+    background:linear-gradient(to right, #ff9966, #ff5e62);
+}
+.canva{
+    background:linear-gradient(to right,#7f00ff,#e100ff);
+}
+.indesign{
+    background:linear-gradient(to right,#ff0084,#33001b);
+}
+
+.nen img{
+    width:350px;
+    position:absolute;
+    right:-110px;
+    bottom:-70px;
+}
+
+.box h2{
+    margin-top:15px;
+    margin-bottom:5px;
+	font-size:22px;
+}
+
+.box p{
+    font-size:14px;
+    line-height:22px;
+    color:#444;
+}
+
+.box a{
+    display:inline-block;
+    margin-top:15px;
+    background:#32c232;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:5px;
+	float:right;
+}
+.box span{
+    color:gray;
+    font-size:14px;
+}
+.box a:hover{
+    background:green;
+}
+
+.chuviettat{
+    position:absolute;
+    top:10px;
+    left:15px;
+
+    font-size:70px;
+    color:white;
+    font-weight:bold;
+
+    opacity:0.9;
+}

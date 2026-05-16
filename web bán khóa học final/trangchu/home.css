@@ -1,0 +1,31 @@
+.phan1 {
+	width:45%;
+	height:50%;
+	background: rgba(255, 168, 73, 0.2);
+	border: 2px solid red;
+	border-radius:10px;
+	margin:5% 0% 0% 15%;
+}
+#mota {
+	margin:8% 0% 0% 10%;
+	font-size:120%;
+}
+#mota h1 {
+	color:red;
+}
+#solieu {
+	display:flex;
+	font-size:200%;
+	margin:0px 0px 0px 70px;
+	color:green;
+}
+#left {
+	padding-right:80px;
+}
+#mygif {
+	position:absolute;
+	top:35%;
+	right:5%;
+	width:60%;
+	height:auto;
+}
